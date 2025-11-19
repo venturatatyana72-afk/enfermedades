@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Enfermedades y Afecciones</title>
+<style>
+    body {
+        font-family: 'Arial', sans-serif;
+        margin:0; padding:0;
+        background: #f0f8ff;
+        color: #333;
+    }
+    header {
+        background: #4CAF50;
+        color: white;
+        text-align: center;
+        padding: 25px 20px;
+    }
+    header h1 { margin:0; font-size: 2.2em; }
+    header p { font-size: 1.1em; }
+
+    .tabs {
+        display: flex;
+        justify-content: center;
+        background: #333;
+        flex-wrap: wrap;
+    }
+    .tabs button {
+        background:#333; color:white;
+        padding:14px 20px; border:none; cursor:pointer;
+        font-size:16px; transition:0.3s; margin:0;
+    }
+    .tabs button:hover { background:#4CAF50; }
+    .tabs button.active { background:#4CAF50; }
+
+    .tab-content {
+        display:none;
+        padding:40px 20px;
+        max-width: 1000px;
+        margin: auto;
+    }
+
+    .card {
+        background: white;
+        padding:25px;
+        margin-bottom:25px;
+        border-radius:15px;
+        box-shadow:0px 6px 15px rgba(0,0,0,0.1);
+        transition: transform 0.3s, box-shadow 0.3s;
+    }
+    .card:hover {
+        transform: translateY(-5px);
+        box-shadow: 0px 10px 25px rgba(0,0,0,0.15);
+    }
+    .card h3 {
+        margin-top:0;
+        color:#4CAF50;
+    }
+    .card p {
+        line-height:1.6;
+        font-size: 1em;
+    }
+
+    iframe {
+        width:100%;
+        height:450px;
+        border:none;
+        border-radius:15px;
+    }
+
+    footer {
+        background:#4CAF50;
+        color:white;
+        text-align:center;
+        padding:25px 20px;
+        margin-top:40px;
+    }
+</style>
+</head>
+<body>
+
+<header>
+    <h1>Enfermedades y Afecciones</h1>
+    <p>Descubre información sobre enfermedades transmitibles, no transmisibles y respiratorias de manera visual y clara.</p>
+</header>
+
+<div class="tabs">
+    <button class="tablink active" onclick="openTab('transmisibles')">Transmisibles</button>
+    <button class="tablink" onclick="openTab('no-transmisibles')">No Transmisibles</button>
+    <button class="tablink" onclick="openTab('respiratorias')">Respiratorias</button>
+    <button class="tablink" onclick="openTab('video')">Video</button>
+</div>
+
+<!-- ENFERMEDADES TRANSMISIBLES -->
+<div id="transmisibles" class="tab-content" style="display:block;">
+    <h2>Enfermedades Transmisibles</h2>
+    
+    <div class="card">
+        <h3>Gripe</h3>
+        <p>La gripe es una enfermedad causada por el virus de la influenza que se propaga fácilmente entre personas. Se manifiesta con fiebre, tos, dolor de garganta y fatiga intensa. La mejor manera de protegerse es vacunándose cada año y manteniendo hábitos de higiene como lavarse las manos frecuentemente y cubrirse al toser o estornudar.</p>
+    </div>
+
+    <div class="card">
+        <h3>COVID-19</h3>
+        <p>El COVID-19 es causado por el virus SARS-CoV-2 y se transmite a través de gotículas respiratorias. Los síntomas más comunes incluyen fiebre, tos, dificultad para respirar y pérdida del gusto u olfato. Para prevenirlo, se recomienda el uso de mascarilla, el distanciamiento social, la ventilación adecuada de espacios y la vacunación completa.</p>
+    </div>
+
+    <div class="card">
+        <h3>Tuberculosis</h3>
+        <p>La tuberculosis es una infección bacteriana que afecta principalmente los pulmones, aunque puede atacar otros órganos. Se caracteriza por tos persistente, fiebre, sudoración nocturna y pérdida de peso. La prevención incluye vacunación (BCG), ventilación de ambientes y detección temprana para iniciar tratamiento.</p>
+    </div>
+
+    <div class="card">
+        <h3>Varicela</h3>
+        <p>La varicela es provocada por el virus varicela-zóster y se transmite de persona a persona mediante el contacto directo o el aire. Los síntomas incluyen erupciones en la piel con picazón, fiebre y malestar general. La vacunación y evitar el contacto con personas infectadas son medidas efectivas de prevención.</p>
+    </div>
+
+    <div class="card">
+        <h3>Hepatitis B</h3>
+        <p>La hepatitis B es una enfermedad viral que afecta el hígado y se transmite a través de sangre y fluidos corporales. Se puede presentar con ictericia, fatiga, náuseas y dolor abdominal. Para prevenirla, es fundamental la vacunación, evitar compartir agujas y mantener prácticas seguras en transfusiones o contacto con sangre.</p>
+    </div>
+</div>
+
+<!-- ENFERMEDADES NO TRANSMISIBLES -->
+<div id="no-transmisibles" class="tab-content">
+    <h2>Enfermedades No Transmisibles</h2>
+    
+    <div class="card">
+        <h3>Diabetes</h3>
+        <p>La diabetes es una enfermedad crónica que afecta la manera en que el cuerpo procesa el azúcar en la sangre. Sus síntomas incluyen sed excesiva, hambre constante y fatiga. Mantener una alimentación balanceada, hacer ejercicio regularmente y realizar controles médicos periódicos ayudan a prevenir y manejar esta enfermedad.</p>
+    </div>
+
+    <div class="card">
+        <h3>Hipertensión</h3>
+        <p>La hipertensión es el aumento prolongado de la presión arterial que puede causar daños al corazón y otros órganos. A menudo es asintomática, pero puede provocar dolor de cabeza o mareos. Prevenirla implica llevar una dieta baja en sal, hacer ejercicio regularmente y controles médicos periódicos.</p>
+    </div>
+
+    <div class="card">
+        <h3>Cáncer</h3>
+        <p>El cáncer es un conjunto de enfermedades caracterizadas por el crecimiento descontrolado de células. Los síntomas varían según el tipo de cáncer, e incluyen fatiga, pérdida de peso y dolor. Prevenirlo implica no fumar, mantener hábitos saludables y realizar revisiones médicas periódicas.</p>
+    </div>
+
+    <div class="card">
+        <h3>Enfermedades Cardíacas</h3>
+        <p>Estas enfermedades afectan al corazón y al sistema circulatorio. Los síntomas pueden incluir dolor en el pecho, fatiga y dificultad para respirar. La prevención se centra en una dieta saludable, ejercicio regular y evitar el consumo de tabaco y alcohol.</p>
+    </div>
+
+    <div class="card">
+        <h3>Obesidad</h3>
+        <p>La obesidad se caracteriza por un exceso de grasa corporal y puede aumentar el riesgo de enfermedades graves como diabetes y problemas cardíacos. Se previene a través de una dieta equilibrada, ejercicio constante y control médico regular.</p>
+    </div>
+</div>
+
+<!-- ENFERMEDADES RESPIRATORIAS -->
+<div id="respiratorias" class="tab-content">
+    <h2>Enfermedades Respiratorias y Otras Afecciones</h2>
+    
+    <div class="card">
+        <h3>Asma</h3>
+        <p>El asma es una enfermedad crónica que inflama y estrecha las vías respiratorias, dificultando la respiración. Los síntomas incluyen tos, silbidos al respirar y dificultad para respirar. Evitar los desencadenantes y seguir el tratamiento indicado por el médico son fundamentales para su manejo.</p>
+    </div>
+
+    <div class="card">
+        <h3>Neumonía</h3>
+        <p>La neumonía es una infección que inflama los sacos de aire en los pulmones y puede ser causada por bacterias, virus u hongos. Los síntomas incluyen fiebre, tos con flema y dolor en el pecho. La prevención se basa en la vacunación, la higiene y evitar fumar.</p>
+    </div>
+
+    <div class="card">
+        <h3>Bronquitis</h3>
+        <p>La bronquitis es la inflamación de los bronquios y se puede producir por virus, bacterias o exposición al humo. Se manifiesta con tos persistente y producción de moco. Evitar el humo y mantener hábitos de higiene respiratoria ayudan a prevenirla.</p>
+    </div>
+
+    <div class="card">
+        <h3>Neumotórax</h3>
+        <p>El neumotórax ocurre cuando se acumula aire en el espacio entre el pulmón y la pared torácica, lo que puede causar dolor y dificultad para respirar. Se puede prevenir evitando traumatismos torácicos y controlando condiciones pulmonares preexistentes.</p>
+    </div>
+
+    <div class="card">
+        <h3>Gripe Estacional</h3>
+        <p>La gripe estacional es causada por virus de la influenza que circulan cada año. Sus síntomas incluyen fiebre, tos, congestión nasal y dolor muscular. La vacunación anual, el lavado de manos y evitar contacto con personas infectadas son formas de prevención efectivas.</p>
+    </div>
+</div>
+<iframe width="560" height="315" src="https://www.youtube.com/embed/piAjdRy7Tn4?si=HUfHtCjnqKytZbuk" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+<footer>
+    <p>&copy; 2025 Enfermedades y Afecciones Proyecto final 1.8 </p>
+</footer>
+
+<script>
+function openTab(tabName) {
+    var i, tabcontent, tablinks;
+    tabcontent = document.getElementsByClassName("tab-content");
+    for (i=0; i<tabcontent.length; i++) { tabcontent[i].style.display="none"; }
+    tablinks = document.getElementsByClassName("tablink");
+    for (i=0; i<tablinks.length; i++) { tablinks[i].className = tablinks[i].className.replace(" active",""); }
+    document.getElementById(tabName).style.display="block";
+    event.currentTarget.className += " active";
+}
+</script>
+
+</body>
+</html>
